@@ -1,0 +1,29 @@
+# 临时/系统
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+
+# 密钥与敏感信息
+.env
+*.key
+*.pem
+*.ppk
+id_rsa
+id_ed25519
+
+# 打包输出
+dist/
+build/
+node_modules/
+__pycache__/
+
+# 大文件（>50MB 不建议直接入库）
+*.zip
+*.rar
+*.7z
